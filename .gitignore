@@ -1,5 +1,7 @@
 # proprietary binaries and local artefacts
 *.dll
+# tracked exception: the stage 7 research image (see artifacts/README.md)
+!artifacts/packed.devirt.stage7.dll
 *.sys
 *.exe
 *.bin

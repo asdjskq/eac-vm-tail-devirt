@@ -1,0 +1,2 @@
+# binary research artefacts go through Git LFS
+artifacts/*.dll filter=lfs diff=lfs merge=lfs -text
