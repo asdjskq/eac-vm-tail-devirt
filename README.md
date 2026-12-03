@@ -281,3 +281,5 @@ the protected files.
 Code is MIT. Reports are CC BY 4.0. The names Easy Anti-Cheat, Epic Online
 Services and Epic Games are trademarks of their owners. No affiliation or
 endorsement is implied.
+
+(let me know if this is helpful, also this was done with shitty ai models all I did was smart prompt)
