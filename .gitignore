@@ -1,0 +1,20 @@
+# proprietary binaries and local artefacts
+*.dll
+*.sys
+*.exe
+*.bin
+*.der
+
+# local inputs and outputs
+input/
+output/
+*.pyc
+__pycache__/
+.venv/
+.idea/
+.vscode/
+
+# local string dumps and memory captures
+eac_strings.txt
+*.dump
+*.mem
